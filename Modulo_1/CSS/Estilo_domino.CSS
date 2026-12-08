@@ -1,0 +1,46 @@
+.contenedor {
+    flex-direction: column;
+    align-items: center;
+}
+.domino {
+    width: 40px;
+    height: 90px;
+    border: 2px solid gray;
+    border-radius: 5px;
+    flex-direction: column;
+    margin: 3px;
+}
+.ficha {
+    position: relative;
+    width: 260px;
+    min-height: 90px;
+    padding: 20px;
+    border: 2px solid rgb(115, 96, 30);
+}
+.lado {
+    width: 40px;
+    height: 45px;
+    position: relative;
+}
+.lado:first-child {
+    border-bottom: 2px solid gray;
+}
+.punto {
+    width: 6px;
+    height: 6px;
+    background-color: #000000;
+    border-radius: 50%;
+    position: absolute;
+}
+.arriba-izquierda{
+    top: 8px;
+    left: 8px;
+}
+.abajo-izquierda{
+    bottom: 8px;
+    left: 8px;
+}
+.centro {
+    top: 18px;
+    left: 18px;
+}
